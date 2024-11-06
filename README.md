@@ -190,77 +190,138 @@ Test program does not test system calls
 / 25 pts
 Total Points: 
 
-
-qemu-system-riscv64 -machine virt -bios none -kernel kernel/kernel -m 128M -smp 3 -nographic -global virtio-mmio.force-legacy=false -drive file=fs.img,if=none,format=raw,id=x0 -device virtio-blk-device,drive=x0,bus=virtio-mmio-bus.0
+balloc: first 879 blocks have been allocated
+balloc: write bitmap block at sector 45
+qemu-system-riscv64 -machine virt -bios none -kernel kernel/kernel -m 128M -smp 1 -nographic -global virtio-mmio.force-legacy=false -drive file=fs.img,if=none,format=raw,id=x0 -device virtio-blk-device,drive=x0,bus=virtio-mmio-bus.0
 
 xv6 kernel is booting
 
-hart 2 starting
-hart 1 starting
 init: starting sh
+
 $ pritest 10 5
+
 Child 0 set to priority 0
-Child 1 set to priority 1
-Child 1 is running with priority 1
-Child: 1	Count: 1
-Child: 1	Count: 2
-Child: 1	Count: 3
+
 Child 0 is running with priority 0
-Child: 1	Count: 4
-Child 2 set to priority 2
-Child 3 set to priority 3
-Child 3 is running with priority 3
-Child 4 set to priority 4
+
 Child: 0	Count: 1
+
 Child: 0	Count: 2
-Child 4 is running with priority 4
-Child: 4	Count: 1
-Child: 4	Count: 2
+
 Child: 0	Count: 3
+
 Child: 0	Count: 4
+
 Child: 0	Count: 5
+
 Child: 0	Count: 6
-Child: 1	Count: 5
-Child: 1	Count: 6
-Child: 1	Count: 7
-Child: 1	Count: 8
-Child 2 is running with priority 2
-Child: 2	Count: 1
-Child: 3	Count: 1
+
 Child: 0	Count: 7
+
 Child: 0	Count: 8
+
 Child: 0	Count: 9
-Child: 1	Count: 9
-Child: 1	Count: 10
-Child: 2	Count: 2
-Child: 2	Count: 3
+
 Child: 0	Count: 10
-Child: 4	Count: 3
-Child: 4	Count: 4
-Child: 4	Count: 5
-Child: 4	Count: 6
-Child: 4	Count: 7
-Child: 4	Count: 8
-Child: 4	Count: 9
-Child: 4	Count: 10
-Child: 3	Count: 2
-Child: 3	Count: 3
-Child: 3	Count: 4
-Child: 3	Count: 5
-Child: 3	Count: 6
-Child: 3	Count: 7
-Child: 3	Count: 8
-Child: 3	Count: 9
-Child: 3	Count: 10
+
+Child 3 set to priority 3
+
+Child 1 set to priority 1
+
+Child 1 is running with priority 1
+
+Child: 1	Count: 1
+
+Child: 1	Count: 2
+
+Child: 1	Count: 3
+
+Child: 1	Count: 4
+
+Child: 1	Count: 5
+
+Child: 1	Count: 6
+
+Child: 1	Count: 7
+
+Child: 1	Count: 8
+
+Child: 1	Count: 9
+
+Child: 1	Count: 10
+
+Child 2 set to priority 2
+
+Child 2 is running with priority 2
+
+Child: 2	Count: 1
+
+Child: 2	Count: 2
+
+Child: 2	Count: 3
+
 Child: 2	Count: 4
+
 Child: 2	Count: 5
+
 Child: 2	Count: 6
+
 Child: 2	Count: 7
+
 Child: 2	Count: 8
+
 Child: 2	Count: 9
+
 Child: 2	Count: 10
-$ QEMU: Terminated
-kevin@kevin:~/xv6-riscv$ 
+
+Child 3 is running with priority 3
+
+Child: 3	Count: 1
+
+Child: 3	Count: 2
+
+Child: 3	Count: 3
+
+Child: 3	Count: 4
+
+Child: 3	Count: 5
+
+Child: 3	Count: 6
+
+Child: 3	Count: 7
+
+Child: 3	Count: 8
+
+Child: 3	Count: 9
+
+Child: 3	Count: 10
+
+Child 4 set to priority 4
+
+Child 4 is running with priority 4
+
+Child: 4	Count: 1
+
+Child: 4	Count: 2
+
+Child: 4	Count: 3
+
+Child: 4	Count: 4
+
+Child: 4	Count: 5
+
+Child: 4	Count: 6
+
+Child: 4	Count: 7
+
+Child: 4	Count: 8
+
+Child: 4	Count: 9
+
+Child: 4	Count: 10
+
+$ 
+
 
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
